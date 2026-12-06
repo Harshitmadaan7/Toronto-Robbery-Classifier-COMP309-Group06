@@ -1,0 +1,12 @@
+Metric,Value
+Original records,41542
+Original columns,31
+Total missing values,104
+Exact duplicate rows,0
+Repeated occurrence ID records,8745
+Distinct occurrence IDs,32797
+Invalid report dates,0
+Invalid occurrence dates,0
+Report dates before occurrence dates,0
+Records with zero coordinates,1123
+Unspecified neighbourhood records,1170

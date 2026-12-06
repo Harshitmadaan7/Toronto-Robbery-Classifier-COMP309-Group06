@@ -1,0 +1,135 @@
+{
+  "info": {
+    "_postman_id": "comp309-group06-toronto-robbery-api",
+    "name": "Toronto Robbery Offence Classifier API (COMP309 Group 06)",
+    "description": "Postman collection for testing the serialized HistGradientBoosting (SMOTE - Tuned) Flask API using unseen held-out test records.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "1. Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:5000/health",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            "health"
+          ]
+        }
+      }
+    },
+    {
+      "name": "2. Get Model Metadata",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:5000/api/metadata",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "metadata"
+          ]
+        }
+      }
+    },
+    {
+      "name": "3. Fetch Random Unseen Test Sample",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:5000/api/sample-test",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            "api",
+            "sample-test"
+          ]
+        }
+      }
+    },
+    {
+      "name": "4. Predict Single Occurrence (POST /predict)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"OCC_YEAR\": 2024,\n  \"OCC_MONTH\": \"October\",\n  \"OCC_DAY\": 15,\n  \"OCC_DOW\": \"Friday\",\n  \"OCC_HOUR\": 21,\n  \"DIVISION\": \"D51\",\n  \"PREMISES_TYPE\": \"Outside\",\n  \"LOCATION_TYPE\": \"Streets, Roads, Highways (Bicycle Path, Private Road)\",\n  \"NEIGHBOURHOOD_158\": \"Moss Park (73)\",\n  \"LAT_WGS84\": 43.6565,\n  \"LONG_WGS84\": -79.3672\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/predict",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            "predict"
+          ]
+        }
+      }
+    },
+    {
+      "name": "5. Predict Batch Occurrences (POST /predict-batch)",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"records\": [\n    {\n      \"OCC_YEAR\": 2023,\n      \"OCC_MONTH\": \"July\",\n      \"OCC_DAY\": 12,\n      \"OCC_DOW\": \"Wednesday\",\n      \"OCC_HOUR\": 14,\n      \"DIVISION\": \"D52\",\n      \"PREMISES_TYPE\": \"Commercial\",\n      \"LOCATION_TYPE\": \"Bank And Other Financial Institutions (Money Mart, Tsx)\",\n      \"NEIGHBOURHOOD_158\": \"Yonge-Bay Corridor (170)\",\n      \"LAT_WGS84\": 43.6532,\n      \"LONG_WGS84\": -79.3832\n    },\n    {\n      \"OCC_YEAR\": 2024,\n      \"OCC_MONTH\": \"November\",\n      \"OCC_DAY\": 8,\n      \"OCC_DOW\": \"Friday\",\n      \"OCC_HOUR\": 2,\n      \"DIVISION\": \"D14\",\n      \"PREMISES_TYPE\": \"Outside\",\n      \"LOCATION_TYPE\": \"Parking Lots (Apt., Commercial Or Non-Commercial)\",\n      \"NEIGHBOURHOOD_158\": \"Kensington-Chinatown (78)\",\n      \"LAT_WGS84\": 43.6525,\n      \"LONG_WGS84\": -79.3991\n    }\n  ]\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/predict-batch",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "5000",
+          "path": [
+            "predict-batch"
+          ]
+        }
+      }
+    }
+  ]
+}

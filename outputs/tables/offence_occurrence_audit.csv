@@ -1,0 +1,15 @@
+OFFENCE,Record_Level_Count,Occurrence_Level_Count,Unique_Events_With_Offence,Occurrence_Share_Pct,Below_500_Threshold
+Robbery - Mugging,10013,8356,8832,25.48,False
+Robbery With Weapon,8317,6261,6846,19.09,False
+Robbery - Other,7121,5850,6425,17.84,False
+Robbery - Business,6183,4657,5218,14.2,False
+Robbery - Swarming,2947,2256,2420,6.88,False
+Robbery - Vehicle Jacking,1844,1444,1567,4.4,False
+Robbery - Purse Snatch,1284,1166,1204,3.56,False
+Robbery - Home Invasion,1914,1137,1194,3.47,False
+Robbery - Financial Institute,1098,932,972,2.84,False
+Robbery - Delivery Person,338,324,334,0.99,True
+Robbery - Taxi,282,260,267,0.79,True
+Robbery - Atm,144,124,137,0.38,True
+Robbery - Armoured Car,55,28,47,0.09,True
+Robbery To Steal Firearm,2,2,2,0.01,True

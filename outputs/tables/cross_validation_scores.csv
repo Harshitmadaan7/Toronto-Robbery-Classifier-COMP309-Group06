@@ -1,0 +1,6 @@
+Model,CV_Accuracy_Mean,CV_Accuracy_Std,CV_BalAcc_Mean,CV_MacroF1_Mean,CV_MacroF1_Std,CV_WeightedF1_Mean
+HistGradientBoosting (Class-Weighted),0.3662,0.0055,0.4914,0.3805,0.0041,0.3355
+Decision Tree (SMOTE),0.3963,0.0077,0.4393,0.3802,0.0066,0.3622
+Random Forest (Class-Weighted),0.369,0.0034,0.4958,0.3598,0.0033,0.3147
+Logistic Regression (SMOTE),0.3376,0.0026,0.4911,0.3592,0.0033,0.3025
+Logistic Regression (Class-Weighted),0.3404,0.004,0.4924,0.3573,0.0035,0.3033

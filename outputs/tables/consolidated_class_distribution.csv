@@ -1,0 +1,10 @@
+TARGET_OFFENCE_ENCODED,Train_Before_Balancing,Train_After_SMOTE,Test_Untouched
+Robbery - Mugging,6685,6685,1671
+Robbery - Other,5270,6685,1318
+Robbery With Weapon,5009,6685,1252
+Robbery - Business,3725,6685,932
+Robbery - Swarming,1805,6685,451
+Robbery - Vehicle Jacking,1155,6685,289
+Robbery - Purse Snatch,933,6685,233
+Robbery - Home Invasion,909,6685,228
+Robbery - Financial Institute,746,6685,186

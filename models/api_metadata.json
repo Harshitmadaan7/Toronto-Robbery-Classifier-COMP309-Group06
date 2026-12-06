@@ -1,0 +1,1108 @@
+{
+  "divisions": [
+    "D11",
+    "D12",
+    "D13",
+    "D14",
+    "D22",
+    "D23",
+    "D31",
+    "D32",
+    "D33",
+    "D41",
+    "D42",
+    "D43",
+    "D51",
+    "D52",
+    "D53",
+    "D54",
+    "D55",
+    "NSA"
+  ],
+  "premises_types": [
+    "Apartment",
+    "Commercial",
+    "Educational",
+    "House",
+    "Other",
+    "Outside",
+    "Transit"
+  ],
+  "location_types": [
+    "Apartment (Rooming House, Condo)",
+    "Bank And Other Financial Institutions (Money Mart, Tsx)",
+    "Bar / Restaurant",
+    "Commercial Dwelling Unit (Hotel, Motel, B & B, Short Term Rental)",
+    "Community Group Home",
+    "Construction Site (Warehouse, Trailer, Shed)",
+    "Convenience Stores",
+    "Dealership (Car, Motorcycle, Marine, Trailer, Etc.)",
+    "Gas Station (Self, Full, Attached Convenience)",
+    "Go Bus",
+    "Go Station",
+    "Go Train",
+    "Group Homes (Non-Profit, Halfway House,",
+    "Group Homes (Non-Profit, Halfway House, Social Agency)",
+    "Halfway House",
+    "Homeless Shelter / Mission",
+    "Hospital / Institutions / Medical Facilities (Clinic, Dentist, Morgue)",
+    "Jails / Detention Centres",
+    "Nursing Home",
+    "Open Areas (Lakes, Parks, Rivers)",
+    "Other Commercial / Corporate Places (For Profit, Warehouse, Corp. Bldg",
+    "Other Non Commercial / Corporate Places (Non-Profit, Gov'T, Firehall)",
+    "Other Passenger Train",
+    "Other Passenger Train Station",
+    "Other Regional Transit System Vehicle",
+    "Other Train Admin Or Support Facility",
+    "Other Train Tracks",
+    "Other Train Yard",
+    "Parking Lots (Apt., Commercial Or Non-Commercial)",
+    "Pharmacy",
+    "Police / Courts (Parole Board, Probation Office)",
+    "Private Property Structure (Pool, Shed, Detached Garage)",
+    "Religious Facilities (Synagogue, Church, Convent, Mosque)",
+    "Retirement Home",
+    "Schools During Supervised Activity",
+    "Schools During Un-Supervised Activity",
+    "Single Home, House (Attach Garage, Cottage, Mobile)",
+    "Streets, Roads, Highways (Bicycle Path, Private Road)",
+    "Ttc Admin Or Support Facility",
+    "Ttc Bus",
+    "Ttc Bus Garage",
+    "Ttc Bus Stop / Shelter / Loop",
+    "Ttc Light Rail Transit Station",
+    "Ttc Light Rail Vehicle",
+    "Ttc Street Car",
+    "Ttc Subway Station",
+    "Ttc Subway Train",
+    "Ttc Subway Tunnel / Outdoor Tracks",
+    "Ttc Support Vehicle",
+    "Universities / Colleges",
+    "Unknown"
+  ],
+  "neighbourhoods": [
+    "Agincourt North (129)",
+    "Agincourt South-Malvern West (128)",
+    "Alderwood (20)",
+    "Annex (95)",
+    "Avondale (153)",
+    "Banbury-Don Mills (42)",
+    "Bathurst Manor (34)",
+    "Bay-Cloverhill (169)",
+    "Bayview Village (52)",
+    "Bayview Woods-Steeles (49)",
+    "Bedford Park-Nortown (39)",
+    "Beechborough-Greenbrook (112)",
+    "Bendale South (157)",
+    "Bendale-Glen Andrew (156)",
+    "Birchcliffe-Cliffside (122)",
+    "Black Creek (24)",
+    "Blake-Jones (69)",
+    "Briar Hill-Belgravia (108)",
+    "Bridle Path-Sunnybrook-York Mills (41)",
+    "Broadview North (57)",
+    "Brookhaven-Amesbury (30)",
+    "Cabbagetown-South St.James Town (71)",
+    "Caledonia-Fairbank (109)",
+    "Casa Loma (96)",
+    "Centennial Scarborough (133)",
+    "Church-Wellesley (167)",
+    "Clairlea-Birchmount (120)",
+    "Clanton Park (33)",
+    "Cliffcrest (123)",
+    "Corso Italia-Davenport (92)",
+    "Danforth (66)",
+    "Danforth East York (59)",
+    "Don Valley Village (47)",
+    "Dorset Park (126)",
+    "Dovercourt Village (172)",
+    "Downsview (155)",
+    "Downtown Yonge East (168)",
+    "Dufferin Grove (83)",
+    "East End-Danforth (62)",
+    "East L'Amoreaux (148)",
+    "East Willowdale (152)",
+    "Edenbridge-Humber Valley (9)",
+    "Eglinton East (138)",
+    "Elms-Old Rexdale (5)",
+    "Englemount-Lawrence (32)",
+    "Eringate-Centennial-West Deane (11)",
+    "Etobicoke City Centre (159)",
+    "Etobicoke West Mall (13)",
+    "Fenside-Parkwoods (150)",
+    "Flemingdon Park (44)",
+    "Forest Hill North (102)",
+    "Forest Hill South (101)",
+    "Fort York-Liberty Village (163)",
+    "Glenfield-Jane Heights (25)",
+    "Golfdale-Cedarbrae-Woburn (141)",
+    "Greenwood-Coxwell (65)",
+    "Guildwood (140)",
+    "Harbourfront-CityPlace (165)",
+    "Henry Farm (53)",
+    "High Park North (88)",
+    "High Park-Swansea (87)",
+    "Highland Creek (134)",
+    "Hillcrest Village (48)",
+    "Humber Bay Shores (161)",
+    "Humber Heights-Westmount (8)",
+    "Humber Summit (21)",
+    "Humbermede (22)",
+    "Humewood-Cedarvale (106)",
+    "Ionview (125)",
+    "Islington (158)",
+    "Junction Area (90)",
+    "Junction-Wallace Emerson (171)",
+    "Keelesdale-Eglinton West (110)",
+    "Kennedy Park (124)",
+    "Kensington-Chinatown (78)",
+    "Kingsview Village-The Westway (6)",
+    "Kingsway South (15)",
+    "L'Amoreaux West (147)",
+    "Lambton Baby Point (114)",
+    "Lansing-Westgate (38)",
+    "Lawrence Park North (105)",
+    "Lawrence Park South (103)",
+    "Leaside-Bennington (56)",
+    "Little Portugal (84)",
+    "Long Branch (19)",
+    "Malvern East (146)",
+    "Malvern West (145)",
+    "Maple Leaf (29)",
+    "Markland Wood (12)",
+    "Milliken (130)",
+    "Mimico-Queensway (160)",
+    "Morningside (135)",
+    "Morningside Heights (144)",
+    "Moss Park (73)",
+    "Mount Dennis (115)",
+    "Mount Olive-Silverstone-Jamestown (2)",
+    "Mount Pleasant East (99)",
+    "NSA",
+    "New Toronto (18)",
+    "Newtonbrook East (50)",
+    "Newtonbrook West (36)",
+    "North Riverdale (68)",
+    "North St.James Town (74)",
+    "North Toronto (173)",
+    "O'Connor-Parkview (54)",
+    "Oakdale-Beverley Heights (154)",
+    "Oakridge (121)",
+    "Oakwood Village (107)",
+    "Old East York (58)",
+    "Palmerston-Little Italy (80)",
+    "Parkwoods-O'Connor Hills (149)",
+    "Pelmo Park-Humberlea (23)",
+    "Playter Estates-Danforth (67)",
+    "Pleasant View (46)",
+    "Princess-Rosethorn (10)",
+    "Regent Park (72)",
+    "Rexdale-Kipling (4)",
+    "Rockcliffe-Smythe (111)",
+    "Roncesvalles (86)",
+    "Rosedale-Moore Park (98)",
+    "Runnymede-Bloor West Village (89)",
+    "Rustic (28)",
+    "Scarborough Village (139)",
+    "South Eglinton-Davisville (174)",
+    "South Parkdale (85)",
+    "South Riverdale (70)",
+    "St Lawrence-East Bayfront-The Islands (166)",
+    "St.Andrew-Windfields (40)",
+    "Steeles (116)",
+    "Stonegate-Queensway (16)",
+    "Tam O'Shanter-Sullivan (118)",
+    "Taylor-Massey (61)",
+    "The Beaches (63)",
+    "Thistletown-Beaumond Heights (3)",
+    "Thorncliffe Park (55)",
+    "Trinity-Bellwoods (81)",
+    "University (79)",
+    "Victoria Village (43)",
+    "Wellington Place (164)",
+    "West Hill (136)",
+    "West Humber-Clairville (1)",
+    "West Queen West (162)",
+    "West Rouge (143)",
+    "Westminster-Branson (35)",
+    "Weston (113)",
+    "Weston-Pelham Park (91)",
+    "Wexford/Maryvale (119)",
+    "Willowdale West (37)",
+    "Willowridge-Martingrove-Richview (7)",
+    "Woburn North (142)",
+    "Woodbine Corridor (64)",
+    "Woodbine-Lumsden (60)",
+    "Wychwood (94)",
+    "Yonge-Bay Corridor (170)",
+    "Yonge-Doris (151)",
+    "Yonge-Eglinton (100)",
+    "Yonge-St.Clair (97)",
+    "York University Heights (27)",
+    "Yorkdale-Glen Park (31)"
+  ],
+  "neighbourhood_centroids": {
+    "Agincourt North (129)": {
+      "LAT_WGS84": 43.80882,
+      "LONG_WGS84": -79.27096
+    },
+    "Agincourt South-Malvern West (128)": {
+      "LAT_WGS84": 43.7874,
+      "LONG_WGS84": -79.27524
+    },
+    "Alderwood (20)": {
+      "LAT_WGS84": 43.60794,
+      "LONG_WGS84": -79.54523
+    },
+    "Annex (95)": {
+      "LAT_WGS84": 43.66925,
+      "LONG_WGS84": -79.40381
+    },
+    "Avondale (153)": {
+      "LAT_WGS84": 43.76065,
+      "LONG_WGS84": -79.40717
+    },
+    "Banbury-Don Mills (42)": {
+      "LAT_WGS84": 43.73683,
+      "LONG_WGS84": -79.34503
+    },
+    "Bathurst Manor (34)": {
+      "LAT_WGS84": 43.75678,
+      "LONG_WGS84": -79.45621
+    },
+    "Bay-Cloverhill (169)": {
+      "LAT_WGS84": 43.66492,
+      "LONG_WGS84": -79.38637
+    },
+    "Bayview Village (52)": {
+      "LAT_WGS84": 43.7699,
+      "LONG_WGS84": -79.37888
+    },
+    "Bayview Woods-Steeles (49)": {
+      "LAT_WGS84": 43.79329,
+      "LONG_WGS84": -79.3834
+    },
+    "Bedford Park-Nortown (39)": {
+      "LAT_WGS84": 43.73087,
+      "LONG_WGS84": -79.42224
+    },
+    "Beechborough-Greenbrook (112)": {
+      "LAT_WGS84": 43.69298,
+      "LONG_WGS84": -79.47562
+    },
+    "Bendale South (157)": {
+      "LAT_WGS84": 43.75148,
+      "LONG_WGS84": -79.25536
+    },
+    "Bendale-Glen Andrew (156)": {
+      "LAT_WGS84": 43.77365,
+      "LONG_WGS84": -79.256
+    },
+    "Birchcliffe-Cliffside (122)": {
+      "LAT_WGS84": 43.69912,
+      "LONG_WGS84": -79.25598
+    },
+    "Black Creek (24)": {
+      "LAT_WGS84": 43.76343,
+      "LONG_WGS84": -79.51839
+    },
+    "Blake-Jones (69)": {
+      "LAT_WGS84": 43.67682,
+      "LONG_WGS84": -79.33929
+    },
+    "Briar Hill-Belgravia (108)": {
+      "LAT_WGS84": 43.69679,
+      "LONG_WGS84": -79.45027
+    },
+    "Bridle Path-Sunnybrook-York Mills (41)": {
+      "LAT_WGS84": 43.73197,
+      "LONG_WGS84": -79.382
+    },
+    "Broadview North (57)": {
+      "LAT_WGS84": 43.68797,
+      "LONG_WGS84": -79.35086
+    },
+    "Brookhaven-Amesbury (30)": {
+      "LAT_WGS84": 43.70142,
+      "LONG_WGS84": -79.48733
+    },
+    "Cabbagetown-South St.James Town (71)": {
+      "LAT_WGS84": 43.66521,
+      "LONG_WGS84": -79.36885
+    },
+    "Caledonia-Fairbank (109)": {
+      "LAT_WGS84": 43.69108,
+      "LONG_WGS84": -79.45348
+    },
+    "Casa Loma (96)": {
+      "LAT_WGS84": 43.68326,
+      "LONG_WGS84": -79.4159
+    },
+    "Centennial Scarborough (133)": {
+      "LAT_WGS84": 43.77959,
+      "LONG_WGS84": -79.14083
+    },
+    "Church-Wellesley (167)": {
+      "LAT_WGS84": 43.66572,
+      "LONG_WGS84": -79.38308
+    },
+    "Clairlea-Birchmount (120)": {
+      "LAT_WGS84": 43.71202,
+      "LONG_WGS84": -79.28313
+    },
+    "Clanton Park (33)": {
+      "LAT_WGS84": 43.73578,
+      "LONG_WGS84": -79.44719
+    },
+    "Cliffcrest (123)": {
+      "LAT_WGS84": 43.72267,
+      "LONG_WGS84": -79.23516
+    },
+    "Corso Italia-Davenport (92)": {
+      "LAT_WGS84": 43.67787,
+      "LONG_WGS84": -79.44483
+    },
+    "Danforth (66)": {
+      "LAT_WGS84": 43.68227,
+      "LONG_WGS84": -79.33133
+    },
+    "Danforth East York (59)": {
+      "LAT_WGS84": 43.68865,
+      "LONG_WGS84": -79.33616
+    },
+    "Don Valley Village (47)": {
+      "LAT_WGS84": 43.77908,
+      "LONG_WGS84": -79.34718
+    },
+    "Dorset Park (126)": {
+      "LAT_WGS84": 43.76342,
+      "LONG_WGS84": -79.28128
+    },
+    "Dovercourt Village (172)": {
+      "LAT_WGS84": 43.66251,
+      "LONG_WGS84": -79.42844
+    },
+    "Downsview (155)": {
+      "LAT_WGS84": 43.7311,
+      "LONG_WGS84": -79.48102
+    },
+    "Downtown Yonge East (168)": {
+      "LAT_WGS84": 43.65632,
+      "LONG_WGS84": -79.37936
+    },
+    "Dufferin Grove (83)": {
+      "LAT_WGS84": 43.65522,
+      "LONG_WGS84": -79.43706
+    },
+    "East End-Danforth (62)": {
+      "LAT_WGS84": 43.68743,
+      "LONG_WGS84": -79.30111
+    },
+    "East L'Amoreaux (148)": {
+      "LAT_WGS84": 43.79899,
+      "LONG_WGS84": -79.30597
+    },
+    "East Willowdale (152)": {
+      "LAT_WGS84": 43.7706,
+      "LONG_WGS84": -79.40618
+    },
+    "Edenbridge-Humber Valley (9)": {
+      "LAT_WGS84": 43.66874,
+      "LONG_WGS84": -79.51899
+    },
+    "Eglinton East (138)": {
+      "LAT_WGS84": 43.73886,
+      "LONG_WGS84": -79.2463
+    },
+    "Elms-Old Rexdale (5)": {
+      "LAT_WGS84": 43.71954,
+      "LONG_WGS84": -79.55259
+    },
+    "Englemount-Lawrence (32)": {
+      "LAT_WGS84": 43.72295,
+      "LONG_WGS84": -79.43882
+    },
+    "Eringate-Centennial-West Deane (11)": {
+      "LAT_WGS84": 43.65577,
+      "LONG_WGS84": -79.5812
+    },
+    "Etobicoke City Centre (159)": {
+      "LAT_WGS84": 43.62289,
+      "LONG_WGS84": -79.54085
+    },
+    "Etobicoke West Mall (13)": {
+      "LAT_WGS84": 43.6424,
+      "LONG_WGS84": -79.56724
+    },
+    "Fenside-Parkwoods (150)": {
+      "LAT_WGS84": 43.76133,
+      "LONG_WGS84": -79.32715
+    },
+    "Flemingdon Park (44)": {
+      "LAT_WGS84": 43.71562,
+      "LONG_WGS84": -79.33199
+    },
+    "Forest Hill North (102)": {
+      "LAT_WGS84": 43.7003,
+      "LONG_WGS84": -79.43277
+    },
+    "Forest Hill South (101)": {
+      "LAT_WGS84": 43.68913,
+      "LONG_WGS84": -79.41437
+    },
+    "Fort York-Liberty Village (163)": {
+      "LAT_WGS84": 43.63746,
+      "LONG_WGS84": -79.41142
+    },
+    "Glenfield-Jane Heights (25)": {
+      "LAT_WGS84": 43.74915,
+      "LONG_WGS84": -79.51511
+    },
+    "Golfdale-Cedarbrae-Woburn (141)": {
+      "LAT_WGS84": 43.76031,
+      "LONG_WGS84": -79.22406
+    },
+    "Greenwood-Coxwell (65)": {
+      "LAT_WGS84": 43.67576,
+      "LONG_WGS84": -79.32612
+    },
+    "Guildwood (140)": {
+      "LAT_WGS84": 43.74747,
+      "LONG_WGS84": -79.19924
+    },
+    "Harbourfront-CityPlace (165)": {
+      "LAT_WGS84": 43.64011,
+      "LONG_WGS84": -79.39153
+    },
+    "Henry Farm (53)": {
+      "LAT_WGS84": 43.77328,
+      "LONG_WGS84": -79.34101
+    },
+    "High Park North (88)": {
+      "LAT_WGS84": 43.65538,
+      "LONG_WGS84": -79.47118
+    },
+    "High Park-Swansea (87)": {
+      "LAT_WGS84": 43.64444,
+      "LONG_WGS84": -79.46984
+    },
+    "Highland Creek (134)": {
+      "LAT_WGS84": 43.78835,
+      "LONG_WGS84": -79.18328
+    },
+    "Hillcrest Village (48)": {
+      "LAT_WGS84": 43.79846,
+      "LONG_WGS84": -79.35677
+    },
+    "Humber Bay Shores (161)": {
+      "LAT_WGS84": 43.62296,
+      "LONG_WGS84": -79.4812
+    },
+    "Humber Heights-Westmount (8)": {
+      "LAT_WGS84": 43.68761,
+      "LONG_WGS84": -79.52463
+    },
+    "Humber Summit (21)": {
+      "LAT_WGS84": 43.75392,
+      "LONG_WGS84": -79.56294
+    },
+    "Humbermede (22)": {
+      "LAT_WGS84": 43.74816,
+      "LONG_WGS84": -79.54211
+    },
+    "Humewood-Cedarvale (106)": {
+      "LAT_WGS84": 43.688,
+      "LONG_WGS84": -79.42759
+    },
+    "Ionview (125)": {
+      "LAT_WGS84": 43.73231,
+      "LONG_WGS84": -79.2712
+    },
+    "Islington (158)": {
+      "LAT_WGS84": 43.64505,
+      "LONG_WGS84": -79.53955
+    },
+    "Junction Area (90)": {
+      "LAT_WGS84": 43.66961,
+      "LONG_WGS84": -79.47111
+    },
+    "Junction-Wallace Emerson (171)": {
+      "LAT_WGS84": 43.66277,
+      "LONG_WGS84": -79.44324
+    },
+    "Keelesdale-Eglinton West (110)": {
+      "LAT_WGS84": 43.68536,
+      "LONG_WGS84": -79.47279
+    },
+    "Kennedy Park (124)": {
+      "LAT_WGS84": 43.72891,
+      "LONG_WGS84": -79.25573
+    },
+    "Kensington-Chinatown (78)": {
+      "LAT_WGS84": 43.65275,
+      "LONG_WGS84": -79.39866
+    },
+    "Kingsview Village-The Westway (6)": {
+      "LAT_WGS84": 43.69616,
+      "LONG_WGS84": -79.55215
+    },
+    "Kingsway South (15)": {
+      "LAT_WGS84": 43.64825,
+      "LONG_WGS84": -79.51156
+    },
+    "L'Amoreaux West (147)": {
+      "LAT_WGS84": 43.79586,
+      "LONG_WGS84": -79.32392
+    },
+    "Lambton Baby Point (114)": {
+      "LAT_WGS84": 43.6643,
+      "LONG_WGS84": -79.49948
+    },
+    "Lansing-Westgate (38)": {
+      "LAT_WGS84": 43.75962,
+      "LONG_WGS84": -79.41346
+    },
+    "Lawrence Park North (105)": {
+      "LAT_WGS84": 43.72765,
+      "LONG_WGS84": -79.40282
+    },
+    "Lawrence Park South (103)": {
+      "LAT_WGS84": 43.7176,
+      "LONG_WGS84": -79.4102
+    },
+    "Leaside-Bennington (56)": {
+      "LAT_WGS84": 43.70694,
+      "LONG_WGS84": -79.37056
+    },
+    "Little Portugal (84)": {
+      "LAT_WGS84": 43.64944,
+      "LONG_WGS84": -79.42814
+    },
+    "Long Branch (19)": {
+      "LAT_WGS84": 43.59401,
+      "LONG_WGS84": -79.534
+    },
+    "Malvern East (146)": {
+      "LAT_WGS84": 43.80333,
+      "LONG_WGS84": -79.21432
+    },
+    "Malvern West (145)": {
+      "LAT_WGS84": 43.80564,
+      "LONG_WGS84": -79.22566
+    },
+    "Maple Leaf (29)": {
+      "LAT_WGS84": 43.71033,
+      "LONG_WGS84": -79.48087
+    },
+    "Markland Wood (12)": {
+      "LAT_WGS84": 43.63435,
+      "LONG_WGS84": -79.57513
+    },
+    "Milliken (130)": {
+      "LAT_WGS84": 43.81998,
+      "LONG_WGS84": -79.28878
+    },
+    "Mimico-Queensway (160)": {
+      "LAT_WGS84": 43.61378,
+      "LONG_WGS84": -79.49452
+    },
+    "Morningside (135)": {
+      "LAT_WGS84": 43.78483,
+      "LONG_WGS84": -79.20531
+    },
+    "Morningside Heights (144)": {
+      "LAT_WGS84": 43.81693,
+      "LONG_WGS84": -79.20491
+    },
+    "Moss Park (73)": {
+      "LAT_WGS84": 43.6573,
+      "LONG_WGS84": -79.371
+    },
+    "Mount Dennis (115)": {
+      "LAT_WGS84": 43.68887,
+      "LONG_WGS84": -79.49881
+    },
+    "Mount Olive-Silverstone-Jamestown (2)": {
+      "LAT_WGS84": 43.7443,
+      "LONG_WGS84": -79.58709
+    },
+    "Mount Pleasant East (99)": {
+      "LAT_WGS84": 43.70842,
+      "LONG_WGS84": -79.39016
+    },
+    "NSA": {
+      "LAT_WGS84": 43.80075,
+      "LONG_WGS84": -79.40768
+    },
+    "New Toronto (18)": {
+      "LAT_WGS84": 43.60046,
+      "LONG_WGS84": -79.50761
+    },
+    "Newtonbrook East (50)": {
+      "LAT_WGS84": 43.78706,
+      "LONG_WGS84": -79.41557
+    },
+    "Newtonbrook West (36)": {
+      "LAT_WGS84": 43.78579,
+      "LONG_WGS84": -79.42209
+    },
+    "North Riverdale (68)": {
+      "LAT_WGS84": 43.67489,
+      "LONG_WGS84": -79.34872
+    },
+    "North St.James Town (74)": {
+      "LAT_WGS84": 43.66886,
+      "LONG_WGS84": -79.37496
+    },
+    "North Toronto (173)": {
+      "LAT_WGS84": 43.70823,
+      "LONG_WGS84": -79.39831
+    },
+    "O'Connor-Parkview (54)": {
+      "LAT_WGS84": 43.70539,
+      "LONG_WGS84": -79.29946
+    },
+    "Oakdale-Beverley Heights (154)": {
+      "LAT_WGS84": 43.72238,
+      "LONG_WGS84": -79.50897
+    },
+    "Oakridge (121)": {
+      "LAT_WGS84": 43.69395,
+      "LONG_WGS84": -79.2824
+    },
+    "Oakwood Village (107)": {
+      "LAT_WGS84": 43.6935,
+      "LONG_WGS84": -79.4439
+    },
+    "Old East York (58)": {
+      "LAT_WGS84": 43.69353,
+      "LONG_WGS84": -79.34143
+    },
+    "Palmerston-Little Italy (80)": {
+      "LAT_WGS84": 43.66064,
+      "LONG_WGS84": -79.41799
+    },
+    "Parkwoods-O'Connor Hills (149)": {
+      "LAT_WGS84": 43.75092,
+      "LONG_WGS84": -79.32284
+    },
+    "Pelmo Park-Humberlea (23)": {
+      "LAT_WGS84": 43.71716,
+      "LONG_WGS84": -79.53409
+    },
+    "Playter Estates-Danforth (67)": {
+      "LAT_WGS84": 43.67756,
+      "LONG_WGS84": -79.35636
+    },
+    "Pleasant View (46)": {
+      "LAT_WGS84": 43.78709,
+      "LONG_WGS84": -79.33141
+    },
+    "Princess-Rosethorn (10)": {
+      "LAT_WGS84": 43.67242,
+      "LONG_WGS84": -79.55547
+    },
+    "Regent Park (72)": {
+      "LAT_WGS84": 43.66011,
+      "LONG_WGS84": -79.36254
+    },
+    "Rexdale-Kipling (4)": {
+      "LAT_WGS84": 43.7194,
+      "LONG_WGS84": -79.55993
+    },
+    "Rockcliffe-Smythe (111)": {
+      "LAT_WGS84": 43.67724,
+      "LONG_WGS84": -79.48936
+    },
+    "Roncesvalles (86)": {
+      "LAT_WGS84": 43.6437,
+      "LONG_WGS84": -79.44095
+    },
+    "Rosedale-Moore Park (98)": {
+      "LAT_WGS84": 43.67332,
+      "LONG_WGS84": -79.38478
+    },
+    "Runnymede-Bloor West Village (89)": {
+      "LAT_WGS84": 43.65205,
+      "LONG_WGS84": -79.48446
+    },
+    "Rustic (28)": {
+      "LAT_WGS84": 43.70736,
+      "LONG_WGS84": -79.50379
+    },
+    "Scarborough Village (139)": {
+      "LAT_WGS84": 43.74292,
+      "LONG_WGS84": -79.2189
+    },
+    "South Eglinton-Davisville (174)": {
+      "LAT_WGS84": 43.70674,
+      "LONG_WGS84": -79.39661
+    },
+    "South Parkdale (85)": {
+      "LAT_WGS84": 43.63896,
+      "LONG_WGS84": -79.43327
+    },
+    "South Riverdale (70)": {
+      "LAT_WGS84": 43.6624,
+      "LONG_WGS84": -79.34042
+    },
+    "St Lawrence-East Bayfront-The Islands (166)": {
+      "LAT_WGS84": 43.64635,
+      "LONG_WGS84": -79.37216
+    },
+    "St.Andrew-Windfields (40)": {
+      "LAT_WGS84": 43.75349,
+      "LONG_WGS84": -79.38496
+    },
+    "Steeles (116)": {
+      "LAT_WGS84": 43.81621,
+      "LONG_WGS84": -79.31332
+    },
+    "Stonegate-Queensway (16)": {
+      "LAT_WGS84": 43.63073,
+      "LONG_WGS84": -79.4998
+    },
+    "Tam O'Shanter-Sullivan (118)": {
+      "LAT_WGS84": 43.78106,
+      "LONG_WGS84": -79.29811
+    },
+    "Taylor-Massey (61)": {
+      "LAT_WGS84": 43.69441,
+      "LONG_WGS84": -79.29251
+    },
+    "The Beaches (63)": {
+      "LAT_WGS84": 43.67018,
+      "LONG_WGS84": -79.29891
+    },
+    "Thistletown-Beaumond Heights (3)": {
+      "LAT_WGS84": 43.73739,
+      "LONG_WGS84": -79.5662
+    },
+    "Thorncliffe Park (55)": {
+      "LAT_WGS84": 43.70325,
+      "LONG_WGS84": -79.34662
+    },
+    "Trinity-Bellwoods (81)": {
+      "LAT_WGS84": 43.6494,
+      "LONG_WGS84": -79.41397
+    },
+    "University (79)": {
+      "LAT_WGS84": 43.66036,
+      "LONG_WGS84": -79.40247
+    },
+    "Victoria Village (43)": {
+      "LAT_WGS84": 43.72677,
+      "LONG_WGS84": -79.30589
+    },
+    "Wellington Place (164)": {
+      "LAT_WGS84": 43.64673,
+      "LONG_WGS84": -79.39363
+    },
+    "West Hill (136)": {
+      "LAT_WGS84": 43.76804,
+      "LONG_WGS84": -79.18704
+    },
+    "West Humber-Clairville (1)": {
+      "LAT_WGS84": 43.73088,
+      "LONG_WGS84": -79.59929
+    },
+    "West Queen West (162)": {
+      "LAT_WGS84": 43.6437,
+      "LONG_WGS84": -79.41062
+    },
+    "West Rouge (143)": {
+      "LAT_WGS84": 43.80181,
+      "LONG_WGS84": -79.16492
+    },
+    "Westminster-Branson (35)": {
+      "LAT_WGS84": 43.77507,
+      "LONG_WGS84": -79.44844
+    },
+    "Weston (113)": {
+      "LAT_WGS84": 43.70104,
+      "LONG_WGS84": -79.51619
+    },
+    "Weston-Pelham Park (91)": {
+      "LAT_WGS84": 43.67398,
+      "LONG_WGS84": -79.45991
+    },
+    "Wexford/Maryvale (119)": {
+      "LAT_WGS84": 43.74751,
+      "LONG_WGS84": -79.30463
+    },
+    "Willowdale West (37)": {
+      "LAT_WGS84": 43.77277,
+      "LONG_WGS84": -79.41629
+    },
+    "Willowridge-Martingrove-Richview (7)": {
+      "LAT_WGS84": 43.6823,
+      "LONG_WGS84": -79.56314
+    },
+    "Woburn North (142)": {
+      "LAT_WGS84": 43.77433,
+      "LONG_WGS84": -79.23477
+    },
+    "Woodbine Corridor (64)": {
+      "LAT_WGS84": 43.67655,
+      "LONG_WGS84": -79.31765
+    },
+    "Woodbine-Lumsden (60)": {
+      "LAT_WGS84": 43.69529,
+      "LONG_WGS84": -79.31564
+    },
+    "Wychwood (94)": {
+      "LAT_WGS84": 43.67966,
+      "LONG_WGS84": -79.43105
+    },
+    "Yonge-Bay Corridor (170)": {
+      "LAT_WGS84": 43.65524,
+      "LONG_WGS84": -79.38209
+    },
+    "Yonge-Doris (151)": {
+      "LAT_WGS84": 43.76927,
+      "LONG_WGS84": -79.41286
+    },
+    "Yonge-Eglinton (100)": {
+      "LAT_WGS84": 43.70538,
+      "LONG_WGS84": -79.40072
+    },
+    "Yonge-St.Clair (97)": {
+      "LAT_WGS84": 43.68698,
+      "LONG_WGS84": -79.39807
+    },
+    "York University Heights (27)": {
+      "LAT_WGS84": 43.76408,
+      "LONG_WGS84": -79.49471
+    },
+    "Yorkdale-Glen Park (31)": {
+      "LAT_WGS84": 43.71943,
+      "LONG_WGS84": -79.45131
+    }
+  },
+  "location_to_premises": {
+    "Apartment (Rooming House, Condo)": "Apartment",
+    "Bank And Other Financial Institutions (Money Mart, Tsx)": "Commercial",
+    "Bar / Restaurant": "Commercial",
+    "Commercial Dwelling Unit (Hotel, Motel, B & B, Short Term Rental)": "Commercial",
+    "Community Group Home": "Other",
+    "Construction Site (Warehouse, Trailer, Shed)": "Commercial",
+    "Convenience Stores": "Commercial",
+    "Dealership (Car, Motorcycle, Marine, Trailer, Etc.)": "Commercial",
+    "Gas Station (Self, Full, Attached Convenience)": "Commercial",
+    "Go Bus": "Transit",
+    "Go Station": "Transit",
+    "Go Train": "Transit",
+    "Group Homes (Non-Profit, Halfway House,": "Other",
+    "Group Homes (Non-Profit, Halfway House, Social Agency)": "Other",
+    "Halfway House": "Other",
+    "Homeless Shelter / Mission": "Other",
+    "Hospital / Institutions / Medical Facilities (Clinic, Dentist, Morgue)": "Other",
+    "Jails / Detention Centres": "Other",
+    "Nursing Home": "Other",
+    "Open Areas (Lakes, Parks, Rivers)": "Outside",
+    "Other Commercial / Corporate Places (For Profit, Warehouse, Corp. Bldg": "Commercial",
+    "Other Non Commercial / Corporate Places (Non-Profit, Gov'T, Firehall)": "Other",
+    "Other Passenger Train": "Transit",
+    "Other Passenger Train Station": "Transit",
+    "Other Regional Transit System Vehicle": "Transit",
+    "Other Train Admin Or Support Facility": "Transit",
+    "Other Train Tracks": "Other",
+    "Other Train Yard": "Outside",
+    "Parking Lots (Apt., Commercial Or Non-Commercial)": "Outside",
+    "Pharmacy": "Other",
+    "Police / Courts (Parole Board, Probation Office)": "Other",
+    "Private Property Structure (Pool, Shed, Detached Garage)": "Other",
+    "Religious Facilities (Synagogue, Church, Convent, Mosque)": "Other",
+    "Retirement Home": "Other",
+    "Schools During Supervised Activity": "Educational",
+    "Schools During Un-Supervised Activity": "Educational",
+    "Single Home, House (Attach Garage, Cottage, Mobile)": "House",
+    "Streets, Roads, Highways (Bicycle Path, Private Road)": "Outside",
+    "Ttc Admin Or Support Facility": "Transit",
+    "Ttc Bus": "Transit",
+    "Ttc Bus Garage": "Transit",
+    "Ttc Bus Stop / Shelter / Loop": "Outside",
+    "Ttc Light Rail Transit Station": "Transit",
+    "Ttc Light Rail Vehicle": "Transit",
+    "Ttc Street Car": "Transit",
+    "Ttc Subway Station": "Transit",
+    "Ttc Subway Train": "Transit",
+    "Ttc Subway Tunnel / Outdoor Tracks": "Transit",
+    "Ttc Support Vehicle": "Transit",
+    "Universities / Colleges": "Educational",
+    "Unknown": "Other"
+  },
+  "neighbourhood_to_division": {
+    "Agincourt North (129)": "D42",
+    "Agincourt South-Malvern West (128)": "D42",
+    "Alderwood (20)": "D22",
+    "Annex (95)": "D53",
+    "Avondale (153)": "D32",
+    "Banbury-Don Mills (42)": "D33",
+    "Bathurst Manor (34)": "D32",
+    "Bay-Cloverhill (169)": "D52",
+    "Bayview Village (52)": "D33",
+    "Bayview Woods-Steeles (49)": "D33",
+    "Bedford Park-Nortown (39)": "D32",
+    "Beechborough-Greenbrook (112)": "D12",
+    "Bendale South (157)": "D41",
+    "Bendale-Glen Andrew (156)": "D43",
+    "Birchcliffe-Cliffside (122)": "D41",
+    "Black Creek (24)": "D31",
+    "Blake-Jones (69)": "D55",
+    "Briar Hill-Belgravia (108)": "D13",
+    "Bridle Path-Sunnybrook-York Mills (41)": "D53",
+    "Broadview North (57)": "D55",
+    "Brookhaven-Amesbury (30)": "D12",
+    "Cabbagetown-South St.James Town (71)": "D51",
+    "Caledonia-Fairbank (109)": "D13",
+    "Casa Loma (96)": "D13",
+    "Centennial Scarborough (133)": "D43",
+    "Church-Wellesley (167)": "D51",
+    "Clairlea-Birchmount (120)": "D41",
+    "Clanton Park (33)": "D32",
+    "Cliffcrest (123)": "D43",
+    "Corso Italia-Davenport (92)": "D13",
+    "Danforth (66)": "D55",
+    "Danforth East York (59)": "D55",
+    "Don Valley Village (47)": "D33",
+    "Dorset Park (126)": "D41",
+    "Dovercourt Village (172)": "D14",
+    "Downsview (155)": "D31",
+    "Downtown Yonge East (168)": "D51",
+    "Dufferin Grove (83)": "D11",
+    "East End-Danforth (62)": "D55",
+    "East L'Amoreaux (148)": "D42",
+    "East Willowdale (152)": "D32",
+    "Edenbridge-Humber Valley (9)": "D22",
+    "Eglinton East (138)": "D43",
+    "Elms-Old Rexdale (5)": "D23",
+    "Englemount-Lawrence (32)": "D32",
+    "Eringate-Centennial-West Deane (11)": "D22",
+    "Etobicoke City Centre (159)": "D22",
+    "Etobicoke West Mall (13)": "D22",
+    "Fenside-Parkwoods (150)": "D33",
+    "Flemingdon Park (44)": "D54",
+    "Forest Hill North (102)": "D13",
+    "Forest Hill South (101)": "D13",
+    "Fort York-Liberty Village (163)": "D14",
+    "Glenfield-Jane Heights (25)": "D31",
+    "Golfdale-Cedarbrae-Woburn (141)": "D43",
+    "Greenwood-Coxwell (65)": "D55",
+    "Guildwood (140)": "D43",
+    "Harbourfront-CityPlace (165)": "D52",
+    "Henry Farm (53)": "D33",
+    "High Park North (88)": "D11",
+    "High Park-Swansea (87)": "D11",
+    "Highland Creek (134)": "D43",
+    "Hillcrest Village (48)": "D33",
+    "Humber Bay Shores (161)": "D22",
+    "Humber Heights-Westmount (8)": "D23",
+    "Humber Summit (21)": "D31",
+    "Humbermede (22)": "D31",
+    "Humewood-Cedarvale (106)": "D13",
+    "Ionview (125)": "D41",
+    "Islington (158)": "D22",
+    "Junction Area (90)": "D11",
+    "Junction-Wallace Emerson (171)": "D11",
+    "Keelesdale-Eglinton West (110)": "D12",
+    "Kennedy Park (124)": "D41",
+    "Kensington-Chinatown (78)": "D14",
+    "Kingsview Village-The Westway (6)": "D23",
+    "Kingsway South (15)": "D22",
+    "L'Amoreaux West (147)": "D42",
+    "Lambton Baby Point (114)": "D11",
+    "Lansing-Westgate (38)": "D32",
+    "Lawrence Park North (105)": "D32",
+    "Lawrence Park South (103)": "D53",
+    "Leaside-Bennington (56)": "D53",
+    "Little Portugal (84)": "D14",
+    "Long Branch (19)": "D22",
+    "Malvern East (146)": "D42",
+    "Malvern West (145)": "D42",
+    "Maple Leaf (29)": "D12",
+    "Markland Wood (12)": "D22",
+    "Milliken (130)": "D42",
+    "Mimico-Queensway (160)": "D22",
+    "Morningside (135)": "D43",
+    "Morningside Heights (144)": "D42",
+    "Moss Park (73)": "D51",
+    "Mount Dennis (115)": "D12",
+    "Mount Olive-Silverstone-Jamestown (2)": "D23",
+    "Mount Pleasant East (99)": "D53",
+    "NSA": "NSA",
+    "New Toronto (18)": "D22",
+    "Newtonbrook East (50)": "D32",
+    "Newtonbrook West (36)": "D32",
+    "North Riverdale (68)": "D55",
+    "North St.James Town (74)": "D51",
+    "North Toronto (173)": "D53",
+    "O'Connor-Parkview (54)": "D54",
+    "Oakdale-Beverley Heights (154)": "D31",
+    "Oakridge (121)": "D41",
+    "Oakwood Village (107)": "D13",
+    "Old East York (58)": "D55",
+    "Palmerston-Little Italy (80)": "D14",
+    "Parkwoods-O'Connor Hills (149)": "D33",
+    "Pelmo Park-Humberlea (23)": "D31",
+    "Playter Estates-Danforth (67)": "D55",
+    "Pleasant View (46)": "D33",
+    "Princess-Rosethorn (10)": "D22",
+    "Regent Park (72)": "D51",
+    "Rexdale-Kipling (4)": "D23",
+    "Rockcliffe-Smythe (111)": "D12",
+    "Roncesvalles (86)": "D11",
+    "Rosedale-Moore Park (98)": "D53",
+    "Runnymede-Bloor West Village (89)": "D11",
+    "Rustic (28)": "D12",
+    "Scarborough Village (139)": "D43",
+    "South Eglinton-Davisville (174)": "D53",
+    "South Parkdale (85)": "D14",
+    "South Riverdale (70)": "D55",
+    "St Lawrence-East Bayfront-The Islands (166)": "D51",
+    "St.Andrew-Windfields (40)": "D32",
+    "Steeles (116)": "D42",
+    "Stonegate-Queensway (16)": "D22",
+    "Tam O'Shanter-Sullivan (118)": "D42",
+    "Taylor-Massey (61)": "D55",
+    "The Beaches (63)": "D55",
+    "Thistletown-Beaumond Heights (3)": "D23",
+    "Thorncliffe Park (55)": "D53",
+    "Trinity-Bellwoods (81)": "D14",
+    "University (79)": "D14",
+    "Victoria Village (43)": "D33",
+    "Wellington Place (164)": "D52",
+    "West Hill (136)": "D43",
+    "West Humber-Clairville (1)": "D23",
+    "West Queen West (162)": "D14",
+    "West Rouge (143)": "D42",
+    "Westminster-Branson (35)": "D32",
+    "Weston (113)": "D12",
+    "Weston-Pelham Park (91)": "D12",
+    "Wexford/Maryvale (119)": "D41",
+    "Willowdale West (37)": "D32",
+    "Willowridge-Martingrove-Richview (7)": "D23",
+    "Woburn North (142)": "D43",
+    "Woodbine Corridor (64)": "D55",
+    "Woodbine-Lumsden (60)": "D55",
+    "Wychwood (94)": "D13",
+    "Yonge-Bay Corridor (170)": "D52",
+    "Yonge-Doris (151)": "D32",
+    "Yonge-Eglinton (100)": "D53",
+    "Yonge-St.Clair (97)": "D53",
+    "York University Heights (27)": "D31",
+    "Yorkdale-Glen Park (31)": "D32"
+  },
+  "class_names": [
+    "Robbery - Business",
+    "Robbery - Financial Institute",
+    "Robbery - Home Invasion",
+    "Robbery - Mugging",
+    "Robbery - Other",
+    "Robbery - Purse Snatch",
+    "Robbery - Swarming",
+    "Robbery - Vehicle Jacking",
+    "Robbery With Weapon"
+  ]
+}

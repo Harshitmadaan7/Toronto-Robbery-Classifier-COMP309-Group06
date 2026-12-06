@@ -1,0 +1,5 @@
+Algorithm,Before_Model,After_Model,Before_MacroF1,After_MacroF1,Delta_MacroF1,Before_BalAcc,After_BalAcc,Before_AUC,After_AUC
+Logistic Regression,Logistic Regression (SMOTE),Logistic Regression (SMOTE - Tuned),0.3496,0.3518,0.0022,0.4776,0.4789,0.7882,0.7868
+Decision Tree,Decision Tree (SMOTE),Decision Tree (SMOTE - Tuned),0.3741,0.3818,0.0077,0.43,0.4447,0.7606,0.7643
+Random Forest,Random Forest (SMOTE),Random Forest (SMOTE - Tuned),0.3748,0.3953,0.0205,0.4781,0.4564,0.7974,0.7973
+HistGradientBoosting,HistGradientBoosting (SMOTE),HistGradientBoosting (SMOTE - Tuned),0.3946,0.3989,0.0043,0.433,0.4299,0.8026,0.8026

@@ -1,0 +1,18 @@
+# Python & Virtual Environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Oversized regenerable pickle intermediates (>100 MB GitHub limit)
+# Regenerate locally via scripts/05_data_modelling.py and scripts/06_model_building.py
+data/processed/modelling_splits.pkl
+models/all_models_evaluation.pkl

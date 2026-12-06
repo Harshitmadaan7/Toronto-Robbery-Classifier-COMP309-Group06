@@ -1,0 +1,5 @@
+Model,Tuning_Method,Best_Val_MacroF1,Best_Params,Tuning_Time_Sec,Test_Macro_F1,Test_Balanced_Acc,Test_ROC_AUC
+Logistic Regression (SMOTE - Tuned),3-Fold RandomizedSearchCV (8 trials),0.3597,"{'smote__k_neighbors': 5, 'clf__C': 3.0}",93.3,0.3518,0.4789,0.7868
+Decision Tree (SMOTE - Tuned),3-Fold RandomizedSearchCV (10 trials),0.3821,"{'clf__min_samples_split': 40, 'clf__min_samples_leaf': 35, 'clf__max_depth': 20, 'clf__criterion': 'gini'}",82.45,0.3818,0.4447,0.7643
+Random Forest (SMOTE - Tuned),3-Fold RandomizedSearchCV (6 trials),0.399,"{'clf__min_samples_leaf': 3, 'clf__max_features': 0.15, 'clf__max_depth': 30}",42.02,0.3953,0.4564,0.7973
+HistGradientBoosting (SMOTE - Tuned),Stratified Train/Val Search (6 configs),0.4058,"{'learning_rate': 0.05, 'max_leaf_nodes': 80, 'min_samples_leaf': 40, 'l2_regularization': 5.0, 'max_iter': 120}",591.59,0.3989,0.4299,0.8026

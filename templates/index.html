@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Toronto Robbery Offence Classifier — COMP309 Group 06</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="page-shell">
+    <header class="app-header">
+      <div>
+        <h1 class="app-title">Toronto Robbery Offence Classifier</h1>
+        <p class="app-subtitle">
+          COMP309 Group 06 · Model: <strong>{{ model_name }}</strong> · Serialized via <code>pickle</code>
+        </p>
+      </div>
+      <div class="metrics-strip" aria-label="Model validation metrics">
+        <span class="metric-pill">Classes: <strong>{{ class_names|length }}</strong></span>
+        <span class="metric-pill">Macro ROC-AUC: <strong>{{ "%.4f"|format(test_metrics.get("ROC_AUC_OvR_Macro", 0.8026)) }}</strong></span>
+        <span class="metric-pill">Macro F1: <strong>{{ "%.4f"|format(test_metrics.get("Macro_F1", 0.3989)) }}</strong></span>
+        <span class="metric-pill">Unseen Test Pool: <strong>{{ test_sample_count }}</strong></span>
+      </div>
+    </header>
+
+    <div id="status-announcer" role="status" aria-live="polite" class="visually-hidden"></div>
+
+    <main class="dashboard-grid">
+      <!-- Left Panel: Input Form -->
+      <section class="panel" aria-labelledby="form-heading">
+        <h2 id="form-heading" class="panel-heading">Occurrence Feature Input</h2>
+
+        <div class="preset-bar">
+          <button type="button" id="load-random-test-btn">
+            Load Random Unseen Test Case
+          </button>
+          <div class="test-filter-row">
+            <label for="test-offence-filter">Or sample unseen test case by actual offence:</label>
+            <select id="test-offence-filter">
+              {% for cls in class_names %}
+              <option value="{{ cls }}">{{ cls }}</option>
+              {% endfor %}
+            </select>
+            <button type="button" id="load-by-offence-btn">Load &amp; Predict</button>
+          </div>
+        </div>
+
+        {% if form_errors %}
+        <div class="server-errors" role="alert">
+          <strong>Please fix the following input issues:</strong>
+          <ul>
+            {% for err in form_errors %}
+            <li>{{ err }}</li>
+            {% endfor %}
+          </ul>
+        </div>
+        {% endif %}
+
+        <div id="server-error-box" class="server-errors" role="alert" hidden></div>
+
+        <form id="prediction-form" action="/" method="POST" aria-labelledby="form-heading">
+          <fieldset>
+            <legend>When Did the Occurrence Happen?</legend>
+            <div class="fields-grid">
+              <div class="field">
+                <label for="OCC_YEAR">Occurrence Year <span class="req-star" aria-hidden="true">*</span></label>
+                <span id="year-hint" class="hint">Range: 2014–2026</span>
+                <input type="number" id="OCC_YEAR" name="OCC_YEAR" min="2000" max="2035"
+                       value="{{ form_values.OCC_YEAR }}" required
+                       aria-describedby="year-hint" data-error="year-err">
+                <div id="year-err" class="error-msg">Enter a valid year between 2000 and 2035.</div>
+              </div>
+
+              <div class="field">
+                <label for="OCC_MONTH">Month <span class="req-star" aria-hidden="true">*</span></label>
+                <span id="month-hint" class="hint">Calendar month</span>
+                <select id="OCC_MONTH" name="OCC_MONTH" required aria-describedby="month-hint" data-error="month-err">
+                  {% for m in months %}
+                  <option value="{{ m }}" {% if form_values.OCC_MONTH == m %}selected{% endif %}>{{ m }}</option>
+                  {% endfor %}
+                </select>
+                <div id="month-err" class="error-msg">Please select an occurrence month.</div>
+              </div>
+
+              <div class="field">
+                <label for="OCC_DAY">Day of Month <span class="req-star" aria-hidden="true">*</span></label>
+                <span id="day-hint" class="hint">1 to 31</span>
+                <input type="number" id="OCC_DAY" name="OCC_DAY" min="1" max="31"
+                       value="{{ form_values.OCC_DAY }}" required
+                       aria-describedby="day-hint" data-error="day-err">
+                <div id="day-err" class="error-msg">Enter a day of the month from 1 to 31.</div>
+              </div>
+
+              <div class="field">
+                <label for="OCC_DOW">Day of Week <span class="req-star" aria-hidden="true">*</span></label>
+                <span id="dow-hint" class="hint">Monday through Sunday</span>
+                <select id="OCC_DOW" name="OCC_DOW" required aria-describedby="dow-hint" data-error="dow-err">
+                  {% for d in days_of_week %}
+                  <option value="{{ d }}" {% if form_values.OCC_DOW == d %}selected{% endif %}>{{ d }}</option>
+                  {% endfor %}
+                </select>
+                <div id="dow-err" class="error-msg">Please select a day of the week.</div>
+              </div>
+
+              <div class="field field-full">
+                <label for="OCC_HOUR">Hour of Day (24-Hour Clock) <span class="req-star" aria-hidden="true">*</span></label>
+                <span id="hour-hint" class="hint">0 = Midnight, 12 = Noon, 23 = 11:00 PM</span>
+                <input type="number" id="OCC_HOUR" name="OCC_HOUR" min="0" max="23"
+                       value="{{ form_values.OCC_HOUR }}" required
+                       aria-describedby="hour-hint" data-error="hour-err">
+                <div id="hour-err" class="error-msg">Enter an hour between 0 and 23.</div>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Where Did It Occur? (Toronto Intersection &amp; Premises)</legend>
+            <div class="fields-grid">
+              <div class="field">
+                <label for="LOCATION_TYPE">Location Type <span class="req-star" aria-hidden="true">*</span></label>
+                <span id="loc-hint" class="hint">Selecting updates Premises Type automatically</span>
+                <select id="LOCATION_TYPE" name="LOCATION_TYPE" required aria-describedby="loc-hint" data-error="loc-err">
+                  {% for loc in location_types %}
+                  <option value="{{ loc }}" {% if form_values.LOCATION_TYPE == loc %}selected{% endif %}>{{ loc }}</option>
+                  {% endfor %}
+                </select>
+                <div id="loc-err" class="error-msg">Please choose a location type.</div>
+              </div>
+
+              <div class="field">
+                <label for="PREMISES_TYPE">Premises Type <span class="req-star" aria-hidden="true">*</span></label>
+                <span id="prem-hint" class="hint">7 TPS premises categories</span>
+                <select id="PREMISES_TYPE" name="PREMISES_TYPE" required aria-describedby="prem-hint" data-error="prem-err">
+                  {% for p in premises_types %}
+                  <option value="{{ p }}" {% if form_values.PREMISES_TYPE == p %}selected{% endif %}>{{ p }}</option>
+                  {% endfor %}
+                </select>
+                <div id="prem-err" class="error-msg">Please choose a premises type.</div>
+              </div>
+
+              <div class="field">
+                <label for="NEIGHBOURHOOD_158">Neighbourhood (158 Structure) <span class="req-star" aria-hidden="true">*</span></label>
+                <span id="hood-hint" class="hint">Start typing to search 159 neighbourhoods</span>
+                <input type="text" id="NEIGHBOURHOOD_158" name="NEIGHBOURHOOD_158"
+                       list="neighbourhood-list" value="{{ form_values.NEIGHBOURHOOD_158 }}"
+                       autocomplete="off" autocorrect="off" spellcheck="false" required
+                       aria-describedby="hood-hint" data-error="hood-err">
+                <div id="hood-err" class="error-msg">Please enter or select a valid Toronto neighbourhood.</div>
+                <datalist id="neighbourhood-list">
+                  {% for h in neighbourhoods %}
+                  <option value="{{ h }}"></option>
+                  {% endfor %}
+                </datalist>
+              </div>
+
+              <div class="field">
+                <label for="DIVISION">Police Division <span class="req-star" aria-hidden="true">*</span></label>
+                <span id="div-hint" class="hint">TPS Division (D11–D55 or NSA)</span>
+                <select id="DIVISION" name="DIVISION" required aria-describedby="div-hint" data-error="div-err">
+                  {% for div in divisions %}
+                  <option value="{{ div }}" {% if form_values.DIVISION == div %}selected{% endif %}>{{ div }}</option>
+                  {% endfor %}
+                </select>
+                <div id="div-err" class="error-msg">Please select a police division.</div>
+              </div>
+
+              <div class="field">
+                <label for="LAT_WGS84">Latitude (WGS84) <span class="req-star" aria-hidden="true">*</span></label>
+                <span id="lat-hint" class="hint">Toronto range: ~43.58 to 43.84</span>
+                <input type="number" step="0.000001" id="LAT_WGS84" name="LAT_WGS84"
+                       value="{{ form_values.LAT_WGS84 }}" required
+                       aria-describedby="lat-hint" data-error="lat-err">
+                <div id="lat-err" class="error-msg">Enter a valid Toronto latitude (e.g., 43.6565).</div>
+              </div>
+
+              <div class="field">
+                <label for="LONG_WGS84">Longitude (WGS84) <span class="req-star" aria-hidden="true">*</span></label>
+                <span id="lon-hint" class="hint">Toronto range: ~-79.64 to -79.12</span>
+                <input type="number" step="0.000001" id="LONG_WGS84" name="LONG_WGS84"
+                       value="{{ form_values.LONG_WGS84 }}" required
+                       aria-describedby="lon-hint" data-error="lon-err">
+                <div id="lon-err" class="error-msg">Enter a valid Toronto longitude (e.g., -79.3672).</div>
+              </div>
+
+              <div class="field field-full">
+                <div class="inline-helper-row">
+                  <button type="button" id="fill-coords-btn">Auto-Fill Coords &amp; Division from Neighbourhood</button>
+                </div>
+              </div>
+            </div>
+          </fieldset>
+
+          <div class="form-actions">
+            <button type="submit" id="submit-btn" class="btn-primary">Predict Robbery Offence</button>
+            <button type="reset">Reset Form</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- Right Panel: Results & Postman Payload -->
+      <section class="panel" aria-labelledby="results-heading">
+        <h2 id="results-heading" class="panel-heading">Prediction Output &amp; Offence Risk Breakdown</h2>
+
+        <div id="result-empty" {% if prediction_result %}hidden{% endif %}>
+          <div class="prediction-hero">
+            <div class="prediction-kicker">Ready for Inference</div>
+            <div class="prediction-value">Submit features or load an unseen test case</div>
+            <p class="prediction-confidence">
+              The API computes all 23 engineered features, applies the fitted preprocessor (255 columns),
+              and ranks all 9 consolidated robbery offences by predicted probability.
+            </p>
+          </div>
+        </div>
+
+        <div id="result-content" {% if not prediction_result %}hidden{% endif %}>
+          <div class="prediction-hero">
+            <div class="prediction-kicker">Most Likely Offence Classification</div>
+            <div id="pred-offence" class="prediction-value">
+              {{ prediction_result.predicted_offence if prediction_result else "" }}
+            </div>
+            <div id="pred-confidence" class="prediction-confidence">
+              {% if prediction_result %}
+              Top confidence: {{ "%.2f"|format(prediction_result.confidence_pct) }}% · Model: {{ prediction_result.model_name }}
+              {% endif %}
+            </div>
+            <div id="ground-truth-banner" class="ground-truth-banner" hidden></div>
+          </div>
+
+          <div id="top3-cards" class="top3-cards">
+            {% if prediction_result %}
+              {% for item in prediction_result.top_3_predictions %}
+              <div class="top3-card">
+                <div class="top3-rank">#{{ loop.index }} Likelihood</div>
+                <div class="top3-name">{{ item.offence }}</div>
+                <div class="top3-pct">{{ "%.2f"|format(item.confidence_pct) }}%</div>
+              </div>
+              {% endfor %}
+            {% endif %}
+          </div>
+
+          <div tabindex="0" role="region" aria-labelledby="prob-table-caption" class="table-wrapper">
+            <table class="prob-table">
+              <caption id="prob-table-caption">Full 9-Class Offence Probability Distribution</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Offence Class</th>
+                  <th scope="col">Rank</th>
+                  <th scope="col">Distribution</th>
+                  <th scope="col">Confidence</th>
+                </tr>
+              </thead>
+              <tbody id="prob-tbody">
+                {% if prediction_result %}
+                  {% for item in prediction_result.all_probabilities %}
+                  <tr>
+                    <th scope="row">{{ item.offence }}</th>
+                    <td>{{ loop.index }}</td>
+                    <td>
+                      <div class="prob-bar-track">
+                        <div class="prob-bar-fill" style="width: {{ [item.confidence_pct, 1]|max }}%;"></div>
+                      </div>
+                    </td>
+                    <td>{{ "%.2f"|format(item.confidence_pct) }}%</td>
+                  </tr>
+                  {% endfor %}
+                {% endif %}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="json-box">
+          <div class="json-box-header">
+            <span>Postman JSON Request Body (<code>POST /predict</code>)</span>
+            <button type="button" id="copy-json-btn">Copy JSON</button>
+          </div>
+          <pre id="postman-json-pre" class="json-pre"></pre>
+        </div>
+      </section>
+    </main>
+
+    <footer class="app-footer">
+      Toronto Police Service Robbery Open Data · Endpoints: <code>GET /health</code> · <code>GET /api/metadata</code> ·
+      <code>GET /api/sample-test</code> · <code>POST /predict</code> · <code>POST /predict-batch</code>
+    </footer>
+  </div>
+
+  <script src="{{ url_for('static', filename='app.js') }}" defer></script>
+</body>
+</html>
