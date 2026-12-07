@@ -14,6 +14,9 @@ Data Exploration_Group06/
 ├── data/
 │   ├── Robbery_Open_Data.csv                   # Raw TPS Robbery Open Data (41,542 records)
 │   └── processed/                              # Record-level & occurrence-level CSVs (32,797 occurrences)
+├── deliverables/
+│   ├── COMP309_Group06_Toronto_Robbery_Presentation.pptx  # 13-slide Week 14 presentation deck
+│   └── COMP309_Group06_Toronto_Robbery_Report.docx        # Formatted Word technical report
 ├── documentation/
 │   └── PSDP_Open_Data_Documentation.pdf        # Official TPS Open Data metadata guide
 ├── models/
@@ -35,6 +38,8 @@ Data Exploration_Group06/
 │   ├── 06b_hyperparameter_tuning.py            # RandomizedSearchCV & validation-split hyperparameter optimization
 │   ├── 07_model_evaluation.py                  # Confusion matrices, OvR ROC curves, bootstrap CIs & slice analysis
 │   ├── 08_test_api_client.py                   # Automated API client testing on unseen held-out test records
+│   ├── 09_generate_presentation.py             # Generates COMP309_Group06_Toronto_Robbery_Presentation.pptx
+│   ├── 10_generate_word_report.py              # Generates COMP309_Group06_Toronto_Robbery_Report.docx
 │   └── feature_utils.py                        # Shared payload validation & feature engineering module
 ├── static/
 │   ├── app.js                                  # Accessible form validation, fetch inference & Postman preview
