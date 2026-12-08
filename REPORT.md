@@ -46,6 +46,9 @@ Our end-to-end architecture follows modular production ML practices:
 
 ### 3.2 Temporal & Geographic EDA Findings (`04_data_visualization.py`)
 - **Annual Trend:** Occurrences peaked in **2017 (`3,214`)**, dipped during COVID-19 restrictions in **2021 (`1,802`)**, rebounded through **2024 (`2,518`)**, and totaled `2,011` in 2025 (`1,447` through Sept 30, 2026). *(See `outputs/figures/01_annual_robbery_trend.png`)*
+- **Heatmap Proof of 2017 Peak vs. 2020–2021 Drop (`outputs/figures/16_2017_vs_2021_temporal_offence_heatmaps.png`):**
+  - *Year × Month:* Monthly counts were normal through **March 2020 (`274`)**, plunged **40%** in **April 2020 (`165`)**, and reached a 12-year monthly low of **`96` in February 2021** during stay-at-home lockdowns.
+  - *Year × Offence & Premises (2017 vs. 2021):* Street/pedestrian offences collapsed (`Outside` premises: `1,772 → 835`, `-52.9%`; `Mugging`: `1,012 → 413`, `-59.2%`; `Swarming`: `306 → 64`, `-79.1%`; `Financial Institute`: `122 → 40`, `-67.2%`; `Taxi`: `41 → 7`, `-82.9%`), whereas `Business` robberies barely changed (`405 → 380`, `-6.2%`) and `Vehicle Jacking` surged **`+80.0%`** (`50 → 90`).
 - **Monthly, Weekday & Hourly Patterns:** Averages peak in **October (`234.25`)** and **November (`231.50`)** (`02_monthly_robbery_pattern.png`). **Friday (`5,077`)** and **Saturday (`4,810`)** record the highest weekday volumes (`03_weekday_robbery_pattern.png`), while hourly activity surges between **15:00 (`2,086`)** and **20:00–22:00** (peaking at **20:00 with `2,253`** and **21:00 with `2,226`**, `04_hourly_robbery_pattern.png`).
 - **Geographic Concentration:** Top 10 neighbourhoods (led by **Moss Park (`1,167`)**, **Downtown Yonge East (`1,013`)**, and **West Humber-Clairville (`746`)**) account for **22.14%** of specified-neighbourhood occurrences; **Division D51 (`3,505`)** and **D43 (`2,672`)** lead police divisions (`06_top_10_neighbourhoods.png`, `07_robbery_by_police_division.png`).
 

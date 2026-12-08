@@ -419,8 +419,18 @@ def build_report():
     add_bullet(doc, "Geographic Concentration", "The top 10 neighbourhoods account for 22.14% of specified-area occurrences, led by Moss Park (1,167), Downtown Yonge East (1,013), and West Humber-Clairville (746). Division D51 leads all TPS divisions (3,505).")
 
     add_figure(doc, "01_annual_robbery_trend.png", "Figure 1: Annual Robbery Occurrences in Toronto (2014–2026 YTD).")
-    add_figure(doc, "04_hourly_robbery_pattern.png", "Figure 2: Robbery Occurrences by Hour of Day (24-Hour Clock).")
-    add_figure(doc, "06_top_10_neighbourhoods.png", "Figure 3: Top 10 Toronto Neighbourhoods by Unique Robbery Occurrences.")
+    add_body(
+        doc,
+        "To verify why 2017 peaked (3,214) and 2021 dropped (1,802), we cross-tabulated Year x Month and Year x Offence "
+        "(Figure 2). Monthly occurrences remained normal through March 2020 (274) before plunging 40% in April 2020 (165) "
+        "and hitting a 12-year monthly low of 96 in February 2021 during Ontario stay-at-home orders. Offence-level tracking "
+        "confirms that street/pedestrian crimes collapsed from 2017 to 2021 (Outside premises: 1,772 -> 835, -52.9%; "
+        "Mugging: 1,012 -> 413, -59.2%; Swarming: 306 -> 64, -79.1%; Financial Institute: 122 -> 40, -67.2%; Taxi: 41 -> 7, "
+        "-82.9%), whereas essential Business robberies barely declined (405 -> 380, -6.2%) and Vehicle Jacking surged +80.0% (50 -> 90)."
+    )
+    add_figure(doc, "16_2017_vs_2021_temporal_offence_heatmaps.png", "Figure 2: Year x Month & Year x Offence Heatmaps Proving the 2017 Peak and 2020–2021 COVID Lockdown Drop.")
+    add_figure(doc, "04_hourly_robbery_pattern.png", "Figure 3: Robbery Occurrences by Hour of Day (24-Hour Clock).")
+    add_figure(doc, "06_top_10_neighbourhoods.png", "Figure 4: Top 10 Toronto Neighbourhoods by Unique Robbery Occurrences.")
 
     add_h2(doc, "3.3 Offence Imbalance Audit (Addressing Professor Feedback)")
     add_body(
@@ -439,7 +449,7 @@ def build_report():
         audit_rows,
         col_widths=[2.2, 0.85, 1.0, 0.95, 0.75, 0.95],
     )
-    add_figure(doc, "08_offence_class_imbalance_before_after.png", "Figure 4: Offence Distribution — Raw 14 Classes vs. 9 Consolidated Classes vs. SMOTE-Balanced Training Set.")
+    add_figure(doc, "08_offence_class_imbalance_before_after.png", "Figure 5: Offence Distribution — Raw 14 Classes vs. 9 Consolidated Classes vs. SMOTE-Balanced Training Set.")
 
     # ------------------------------------------------------------
     # 4. FEATURE SELECTION
@@ -473,7 +483,7 @@ def build_report():
         "with the 128-feature subset (Macro F1 = 0.3711), HistGradientBoosting achieved higher accuracy using all 255 columns (0.3989) "
         "because tree boosting naturally ignores low-signal sparse indicators."
     )
-    add_figure(doc, "09_feature_selection_importance.png", "Figure 5: Top 20 Features Ranked by ExtraTrees Importance on the Training Split.")
+    add_figure(doc, "09_feature_selection_importance.png", "Figure 6: Top 20 Features Ranked by ExtraTrees Importance on the Training Split.")
 
     # ------------------------------------------------------------
     # 5. DATA MODELLING, ASSUMPTIONS & CONSTRAINTS
@@ -519,7 +529,7 @@ def build_report():
         bva_display,
         col_widths=[1.45, 0.72, 0.72, 0.72, 0.85, 0.85, 0.7, 0.69],
     )
-    add_figure(doc, "15_hyperparameter_tuning_comparison.png", "Figure 6: Impact of Leak-Free Hyperparameter Optimization Across All Four SMOTE Algorithms.")
+    add_figure(doc, "15_hyperparameter_tuning_comparison.png", "Figure 7: Impact of Leak-Free Hyperparameter Optimization Across All Four SMOTE Algorithms.")
 
     add_body(
         doc,
@@ -544,12 +554,12 @@ def build_report():
         col_widths=[2.35, 0.95, 0.68, 0.68, 0.68, 0.72, 0.64],
         highlight_first=True,
     )
-    add_figure(doc, "10_model_comparison_scores.png", "Figure 7: Test-Set Performance Comparison Across Baseline, Balanced, and Tuned Models.")
-    add_figure(doc, "14_per_class_f1_unbalanced_vs_balanced.png", "Figure 8: Per-Class F1-Score — How Balancing Restores Minority Offence Recall (e.g., Purse Snatch).")
+    add_figure(doc, "10_model_comparison_scores.png", "Figure 8: Test-Set Performance Comparison Across Baseline, Balanced, and Tuned Models.")
+    add_figure(doc, "14_per_class_f1_unbalanced_vs_balanced.png", "Figure 9: Per-Class F1-Score — How Balancing Restores Minority Offence Recall (e.g., Purse Snatch).")
 
     add_h2(doc, "7.2 Confusion Matrices, ROC Curves & Per-Class Diagnostics")
-    add_figure(doc, "12_best_model_confusion_matrix_detailed.png", "Figure 9: Confusion Matrix of HistGradientBoosting (SMOTE - Tuned) — Raw Counts & Recall %.")
-    add_figure(doc, "13_roc_curves_ovr.png", "Figure 10: Multi-Class One-vs-Rest (OvR) ROC Curves (Best Model Macro AUC = 0.8026).")
+    add_figure(doc, "12_best_model_confusion_matrix_detailed.png", "Figure 10: Confusion Matrix of HistGradientBoosting (SMOTE - Tuned) — Raw Counts & Recall %.")
+    add_figure(doc, "13_roc_curves_ovr.png", "Figure 11: Multi-Class One-vs-Rest (OvR) ROC Curves (Best Model Macro AUC = 0.8026).")
 
     _, rep_rows = load_csv_rows("best_model_classification_report.csv")
     add_styled_table(
